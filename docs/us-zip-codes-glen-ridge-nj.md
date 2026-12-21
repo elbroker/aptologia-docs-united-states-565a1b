@@ -1,0 +1,12 @@
+# Glen Ridge, NJ ZIP Code: 07028 (Map)
+
+> The ZIP code for Glen Ridge, NJ is 07028, in Essex County. 8,022 people live in it.
+
+## Key findings
+
+1. The ZIP code for Glen Ridge, NJ is 07028, in Essex County. 8,022 people live in it.
+2. What is the ZIP code for Glen Ridge, NJ? 07028.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/glen-ridge-nj](https://www.aptologia.com/us/zip-codes/glen-ridge-nj)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
